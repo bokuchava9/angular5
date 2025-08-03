@@ -1,0 +1,13 @@
+nav{
+    width: 100vw;
+    background-color: cadetblue;
+    display: flex;
+    justify-content: space-around;
+    height: 20vh;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+}
